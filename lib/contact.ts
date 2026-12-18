@@ -1,14 +1,18 @@
 // Safe to import from client components (no prompt text in here).
 export const WHATSAPP_NUMBER = "918435428491";
+export const PHONE_DISPLAY = "+91 84354 28491";
+export const EMAIL = "hello@manishai.xyz";
+export const SITE_URL = "https://manishai.xyz";
+
 export const DEMO_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Hi Manish, I'd like a free demo of an AI assistant for my business."
+  "Hi Manish, I'd like a WhatsApp AI assistant for my business."
 )}`;
 
 /**
  * Opens the on-site chat from any component. Pass a message to have it
  * sent automatically as the visitor's first message.
  *   openChat()                                  -> just opens the chat
- *   openChat("I'd like to book a free demo.")   -> opens and sends it
+ *   openChat("I'd like to see a demo.")         -> opens and sends it
  */
 export function openChat(message?: string) {
   window.dispatchEvent(new CustomEvent("manishai:open-chat", { detail: { message } }));

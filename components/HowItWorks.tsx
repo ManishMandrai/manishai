@@ -12,8 +12,8 @@ export default function HowItWorks() {
       <div className="container-content">
         <SectionHeader
           eyebrow="How it works"
-          title="From first call to a working assistant in about a week."
-          subtitle="A simple, predictable process. You only need to hand me a few things."
+          title="Live in about 7 working days. 4 simple steps."
+          subtitle="You only share information and approve. We handle everything else."
         />
 
         <div className="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
@@ -88,7 +88,7 @@ export default function HowItWorks() {
                   <ClipboardList className="h-4 w-4 text-accent" />
                 </span>
                 <h3 className="text-base font-semibold text-primary">
-                  What I need from you
+                  What we need from you
                 </h3>
               </div>
               <ul className="mt-4 space-y-2.5">
@@ -140,17 +140,17 @@ export default function HowItWorks() {
               transition={{ duration: 0.5, delay: 0.16 }}
               className="rounded-2xl bg-primary p-6 text-white shadow-lift"
             >
-              <h3 className="text-base font-semibold">Ready to start?</h3>
+              <h3 className="text-base font-semibold">Say yes today.</h3>
               <p className="mt-2 text-sm leading-relaxed text-white/70">
-                The first call is free. We'll map out the right assistant for your
-                business.
+                Send your business details and WhatsApp number. Your assistant starts
+                answering customers in about 7 working days.
               </p>
               <button
                 type="button"
-                onClick={() => openChat("I'd like to book a free demo.")}
+                onClick={() => openChat("I'd like to get started.")}
                 className="group mt-5 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-medium text-primary transition-colors hover:bg-section"
               >
-                Book a free demo
+                Get started
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </button>
             </motion.div>

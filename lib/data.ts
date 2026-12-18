@@ -1,20 +1,27 @@
 import {
-  Headset,
+  Zap,
   ListChecks,
-  CalendarClock,
-  Workflow,
-  Star,
-  MessagesSquare,
-  Search,
+  ShoppingCart,
+  BellRing,
+  UserCheck,
+  BarChart3,
+  FileText,
   Hammer,
-  Plug,
+  ClipboardCheck,
   Rocket,
+  MessageSquareWarning,
+  Users,
+  SearchX,
+  Store,
+  Stethoscope,
+  Building2,
 } from "lucide-react";
 
 export const navLinks = [
-  { label: "Services", href: "#services" },
-  { label: "How it Works", href: "#how-it-works" },
-  { label: "About", href: "#about" },
+  { label: "What it does", href: "#services" },
+  { label: "See it work", href: "#see-it-work" },
+  { label: "How it works", href: "#how-it-works" },
+  { label: "Pricing", href: "#pricing" },
   { label: "FAQ", href: "#faq" },
   { label: "Contact", href: "#contact" },
 ];
@@ -23,193 +30,196 @@ export const navLinks = [
 // (lib/chatPrompt.ts), so keep them accurate. Only list what you can deliver.
 export const services = [
   {
-    icon: Headset,
-    title: "AI Receptionist",
-    headline: "Answer every customer message instantly",
-    description:
-      "An assistant that answers customer questions around the clock on WhatsApp and your website.",
-    bullets: [
-      "Trained on your services, prices and FAQs",
-      "Replies in seconds, day or night",
-      "Passes tricky questions to you instead of guessing",
-    ],
-    bestFor: "Clinics, salons, home services",
+    icon: Zap,
+    title: "Replies instantly",
+    description: "Prices, timings, offers and FAQs, answered in seconds, any hour.",
   },
   {
     icon: ListChecks,
-    title: "Lead Qualification",
-    headline: "Know who's serious before you call",
-    description:
-      "Collects the details you need from every new enquiry before you step in.",
-    bullets: [
-      "Asks the right questions: need, budget, timing",
-      "Sends you a clean summary of each lead",
-      "Filters out time-wasters and spam",
-    ],
-    bestFor: "Estate agents, law firms, agencies",
+    title: "Captures every lead",
+    description: "Name, need and city, sorted by how serious the customer is.",
   },
   {
-    icon: CalendarClock,
-    title: "Appointment Booking",
-    headline: "Fill your calendar automatically",
-    description:
-      "Books, confirms and reminds, so your team doesn't have to.",
-    bullets: [
-      "Checks your real availability",
-      "Confirms bookings and sends reminders to cut no-shows",
-      "Handles reschedules and cancellations",
-    ],
-    bestFor: "Clinics, salons, consultants",
+    icon: ShoppingCart,
+    title: "Takes orders and bookings",
+    description: "Collects the details and confirms with the customer.",
   },
   {
-    icon: Star,
-    title: "Reviews & Follow-ups",
-    headline: "Win more five-star reviews",
-    description:
-      "Follows up after every visit or quote, so happy customers leave reviews and warm leads don't go cold.",
-    bullets: [
-      "Asks happy customers for a review after each visit",
-      "Follows up on quotes and unanswered enquiries",
-      "You approve the wording of every message",
-    ],
-    bestFor: "Local service businesses, e-commerce",
+    icon: BellRing,
+    title: "Follows up",
+    description: "Reminds customers who went quiet, so enquiries don't get lost.",
   },
   {
-    icon: MessagesSquare,
-    title: "Website + WhatsApp Chat",
-    headline: "One assistant on every channel",
-    description:
-      "The same assistant on your website chat and your WhatsApp number, sharing one knowledge base.",
-    bullets: [
-      "A website chat widget that matches your brand",
-      "Your WhatsApp Business number connected",
-      "Update an answer once and it changes everywhere",
-    ],
-    bestFor: "Any business with a website and WhatsApp",
+    icon: UserCheck,
+    title: "Hands over to you",
+    description: "Complex or angry chat? You step in. It never guesses.",
   },
   {
-    icon: Workflow,
-    title: "Business Automation",
-    headline: "Automate the busywork",
-    description: "Custom AI workflows built around how your business already runs.",
-    bullets: [
-      "Saves leads to Google Sheets or your CRM",
-      "Alerts your team the moment a lead is hot",
-      "Connects to the tools you already use",
-    ],
-    bestFor: "Teams buried in manual follow-ups",
+    icon: BarChart3,
+    title: "Daily summary",
+    description: "Today's leads, orders and pending chats, in one message.",
   },
+];
+
+export const problems = [
+  {
+    icon: MessageSquareWarning,
+    text: "A customer messages at 11 pm. The reply comes next morning. He has already bought elsewhere.",
+  },
+  {
+    icon: Users,
+    text: "Your team answers \u201crate kya hai?\u201d fifty times a day.",
+  },
+  {
+    icon: SearchX,
+    text: "Enquiries get lost in chats. Nobody follows up.",
+  },
+];
+
+export const examples = [
+  {
+    icon: Store,
+    business: "Shop / Manufacturer",
+    customer: "Rate kya hai? Bulk milega?",
+    result: "Shares prices, asks quantity and city, alerts your sales team.",
+  },
+  {
+    icon: Stethoscope,
+    business: "Clinic / Service",
+    customer: "Kal appointment mil sakta hai?",
+    result: "Shows slots, books one, sends a reminder.",
+  },
+  {
+    icon: Building2,
+    business: "Corporate / B2B",
+    customer: "Need a quote for 500 units.",
+    result: "Collects company and requirement, sends your team a ready summary.",
+  },
+];
+
+export const outcomes = [
+  { title: "Every message answered", text: "Within seconds, any hour." },
+  { title: "More enquiries become sales", text: "Fast replies and follow-ups." },
+  { title: "Lower cost", text: "Less than a part-time employee." },
+  { title: "Your team's time back", text: "They handle only real work." },
 ];
 
 export const steps = [
   {
-    icon: Search,
-    title: "Discover",
+    icon: FileText,
+    title: "You share",
     when: "Day 1",
-    description:
-      "A free call to learn your business, the questions customers ask and how you take bookings.",
+    description: "Your price list, FAQs and timings. A simple WhatsApp message is enough.",
   },
   {
     icon: Hammer,
-    title: "Build",
-    when: "Days 2–4",
-    description:
-      "I train your assistant on your services, prices, tone of voice and FAQs.",
+    title: "We build",
+    when: "Days 2–5",
+    description: "We set up the assistant, its tone, and the WhatsApp approval from Meta.",
   },
   {
-    icon: Plug,
-    title: "Integrate",
-    when: "Day 5",
-    description:
-      "I connect your website chat, WhatsApp and calendar, then we test it together.",
+    icon: ClipboardCheck,
+    title: "You test",
+    when: "Days 5–6",
+    description: "You try it. We tweak until you love it.",
   },
   {
     icon: Rocket,
-    title: "Launch",
-    when: "Days 6–7",
-    description: "Go live, with the first week closely monitored and tuned.",
+    title: "Go live",
+    when: "About 7 working days",
+    description: "Your assistant starts answering real customers.",
   },
 ];
 
 export const needs = [
-  "Your FAQs, services and price list",
-  "Opening hours and booking rules",
-  "Calendar access (Google or similar)",
-  "Your WhatsApp Business account (I help you set it up)",
+  "Your price list and FAQs",
+  "Your business timings",
+  "Your WhatsApp number",
+  "A quick approval before go-live",
 ];
 
 export const afterLaunch = {
   title: "After launch",
   description:
-    "I review real conversations each month, fix gaps and improve answers as your business changes.",
+    "You only share information and approve. We handle everything else.",
   bullets: [
-    "Monthly conversation review",
-    "New FAQs and offers added quickly",
-    "A direct line to me, no ticket queues",
+    "Monthly report of leads and chats",
+    "Content updates within 24 hours",
+    "Support Mon–Sat, 10 am–7 pm",
   ],
 };
 
 export const whatsappNote =
-  "Website chat can go live within days. WhatsApp go-live depends on Meta's business approval, which I handle with you and which can add time.";
+  "Go-live also depends on Meta's WhatsApp approval, which we handle for you. It can occasionally add a little time.";
 
 export const faqs = [
   {
-    question: "How long does setup take?",
+    question: "What exactly is it?",
     answer:
-      "Website chat is usually live within 5 to 7 business days. WhatsApp also depends on Meta's business approval, which I handle with you and which can add extra time.",
+      "A smart assistant on your existing WhatsApp number. It replies with your prices, your offers and your tone, and hands serious chats to you.",
   },
   {
-    question: "Can it work with my business?",
+    question: "Do I need any technical knowledge?",
     answer:
-      "Yes. Every assistant is built around your specific services, FAQs and booking process, so it fits how your business actually operates.",
+      "No. You share your price list, FAQs and timings, and approve the result. We handle everything else.",
   },
   {
-    question: "Can it connect with WhatsApp?",
+    question: "What if it doesn't know the answer?",
     answer:
-      "Yes. WhatsApp is the primary channel we integrate with, alongside your website and existing tools, so conversations stay in one place.",
+      "It never guesses. If it isn't sure, it hands the chat to you.",
   },
   {
-    question: "How much does it cost?",
+    question: "Which languages does it speak?",
     answer:
-      "It depends on the channels and workflows you need. After a free demo you get a clear quote covering setup and monthly fees, with no hidden extras. Meta also charges separately for some WhatsApp messages, at its published rates.",
+      "Hindi, English and Hinglish. It replies in the language your customer writes in.",
   },
   {
-    question: "What if the assistant doesn't know the answer?",
+    question: "How long until it goes live?",
     answer:
-      "It is set up to say so and pass the enquiry to you rather than guess. You stay in control of what it can and can't say.",
+      "About 7 working days. Meta's WhatsApp approval is part of that, and we handle it.",
   },
   {
-    question: "Will customers know they're talking to an AI?",
+    question: "What does it cost?",
     answer:
-      "Yes. The assistant introduces itself as your business's AI assistant, which keeps things honest and builds trust. You choose its name and tone.",
+      "A one-time setup of ₹15,000 + GST, then ₹1,999 a month + GST (founding price for the first 5 businesses, locked for 12 months; regular ₹3,999). WhatsApp message charges are paid at actual cost directly to Meta. We add nothing.",
   },
   {
-    question: "Does it work in other languages?",
+    question: "What does Meta charge for messages?",
     answer:
-      "English and Hindi work well, and the assistant can reply in the language the customer writes in. We test the languages that matter to you during setup.",
+      "Meta gives the first 1,000 service replies each month free, then about ₹0.14 each including GST (December 2026 rate, set by Meta).",
   },
   {
-    question: "What happens to my customers' data?",
+    question: "What does the monthly fee cover?",
     answer:
-      "Conversations are processed by an AI provider to generate replies, and I only keep what your workflow needs, like leads and bookings. I never sell data. See the Privacy page for details.",
+      "The AI, hosting, support, a monthly report and 5 content updates a month. Fair use: up to 3,000 replies a month.",
   },
   {
-    question: "Do you provide ongoing support?",
+    question: "Whose data is it?",
     answer:
-      "Yes. Once live, I monitor performance and refine responses as your business changes, so the assistant keeps improving over time.",
+      "Yours. It is on your number, and we never sell or share it. You can see every chat and pause the assistant any time. See the Privacy page for details.",
+  },
+  {
+    question: "Am I locked in?",
+    answer:
+      "No. Cancel any time with 30 days' notice.",
+  },
+  {
+    question: "What support do I get?",
+    answer:
+      "Real support from Manish directly. Changes are done in 24 hours, Monday to Saturday, 10 am to 7 pm.",
   },
   {
     question: "How do we get started?",
     answer:
-      "Book a free demo below. We'll walk through your business, map out the right automation, and outline next steps together.",
+      "Send your business details and WhatsApp number on WhatsApp or email. Your assistant starts answering customers in about 7 working days.",
   },
 ];
 
 export const whatsappMessages = [
-  { from: "customer", text: "Hi, any 2BHK for rent?" },
-  { from: "ai", text: "Yes! Which area, and your budget?" },
-  { from: "customer", text: "Indiranagar, under 30k." },
-  { from: "ai", text: "We have 3 matches. Site visit this week?" },
-  { from: "customer", text: "Saturday morning works." },
-  { from: "ai", text: "Booked! Sending details shortly." },
+  { from: "customer", text: "Rate kya hai? Bulk milega?" },
+  { from: "ai", text: "Ji, bilkul! Kitni quantity chahiye aur kis city mein?" },
+  { from: "customer", text: "500 pieces, Indore." },
+  { from: "ai", text: "Bulk rate ₹42/piece. Aapki details team ko bhej di hain." },
+  { from: "customer", text: "Theek hai, call karwa dijiye." },
+  { from: "ai", text: "Done! Team aaj 6 baje tak call karegi." },
 ];

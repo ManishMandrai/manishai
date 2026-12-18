@@ -13,17 +13,17 @@ const story = [
   {
     icon: Clock,
     title: "Why I started",
-    text: "Customers message when it suits them, not when you're open. Slow replies quietly cost businesses leads every single day.",
+    text: "Indian customers message on WhatsApp first, at any hour. A slow reply quietly sends them to someone else.",
   },
   {
     icon: Code2,
     title: "How I work",
-    text: "I design, build and tune your assistant myself. No account managers and no hand-offs, so changes are quick.",
+    text: "I build and tune your assistant myself. No account managers and no hand-offs, so changes are done in 24 hours.",
   },
   {
     icon: ShieldCheck,
     title: "My promise",
-    text: "Plain English, clear pricing and honest timelines. If it won't work for your business, I'll tell you.",
+    text: "Plain language, clear pricing and honest timelines. If it won't work for your business, I'll tell you.",
   },
 ];
 
@@ -38,9 +38,9 @@ const tools = [
 ];
 
 const practical = [
-  { icon: Globe, text: "Based in India (IST)" },
-  { icon: Clock, text: "Overlap with UK and US East Coast hours" },
-  { icon: Receipt, text: "Clear quotes, invoiced in USD or GBP" },
+  { icon: Globe, text: "Based in India. Hindi, English & Hinglish" },
+  { icon: Clock, text: "Support Mon–Sat, 10 am–7 pm" },
+  { icon: Receipt, text: "Clear pricing in ₹, GST invoice" },
 ];
 /* ---------------------------------------------------------------- */
 
@@ -102,7 +102,7 @@ export default function About() {
           <SectionHeader
             align="left"
             eyebrow="About"
-            title="A developer-led studio: you talk to the person who builds your assistant."
+            title="You talk to the person who builds your assistant."
           />
 
           <motion.p
@@ -112,9 +112,8 @@ export default function About() {
             transition={{ duration: 0.5, delay: 0.05 }}
             className="mt-5 max-w-prose text-base leading-relaxed text-secondary"
           >
-            I&apos;m Manish, a full-stack developer building practical AI
-            automation for small businesses that can&apos;t afford to miss a
-            message.
+            I&apos;m Manish. I build WhatsApp AI assistants for Indian
+            businesses that can&apos;t afford to miss a customer message.
           </motion.p>
 
           <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">

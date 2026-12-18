@@ -13,31 +13,32 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://manishai.com"),
-  title: "ManishAI — AI Automation for Modern Businesses",
+  metadataBase: new URL("https://manishai.xyz"),
+  title: "Manish AI — WhatsApp AI Assistant for Indian Businesses",
   description:
-    "I build AI assistants that answer customers, qualify leads, automate repetitive work and help businesses respond instantly, 24/7.",
+    "An AI assistant on your WhatsApp number that answers customers in seconds, 24 x 7, in Hindi, English and Hinglish. Captures leads, takes orders and bookings, and follows up. Setup ₹15,000, from ₹1,999 a month.",
   keywords: [
-    "AI automation",
-    "AI receptionist",
+    "WhatsApp AI assistant India",
+    "WhatsApp chatbot for business",
+    "Hinglish AI chatbot",
     "WhatsApp AI assistant",
     "lead qualification",
     "appointment booking automation",
     "business automation",
   ],
   openGraph: {
-    title: "ManishAI — AI Automation for Modern Businesses",
+    title: "Manish AI — WhatsApp AI Assistant for Indian Businesses",
     description:
-      "I build AI assistants that answer customers, qualify leads, automate repetitive work and help businesses respond instantly, 24/7.",
-    url: "https://manishai.com",
-    siteName: "ManishAI",
+      "An AI assistant on your WhatsApp number that answers customers in seconds, 24 x 7, in Hindi, English and Hinglish. Captures leads, takes orders and bookings, and follows up. Setup ₹15,000, from ₹1,999 a month.",
+    url: "https://manishai.xyz",
+    siteName: "Manish AI",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ManishAI — AI Automation for Modern Businesses",
+    title: "Manish AI — WhatsApp AI Assistant for Indian Businesses",
     description:
-      "I build AI assistants that answer customers, qualify leads, automate repetitive work and help businesses respond instantly, 24/7.",
+      "An AI assistant on your WhatsApp number that answers customers in seconds, 24 x 7, in Hindi, English and Hinglish. Captures leads, takes orders and bookings, and follows up. Setup ₹15,000, from ₹1,999 a month.",
   },
   robots: {
     index: true,

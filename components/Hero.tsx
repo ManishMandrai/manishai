@@ -9,11 +9,11 @@ import {
     UserCheck,
     CalendarCheck,
     Stethoscope,
-    Scale,
     Building2,
-    Wrench,
+    Factory,
     Scissors,
     ShoppingBag,
+    GraduationCap,
     type LucideIcon,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
@@ -28,9 +28,9 @@ const fadeUp = (delay = 0) => ({
 });
 
 const proof = [
-    "Live in 5–7 days",
-    "WhatsApp + your website",
-    "Answers 24/7",
+    "Live in about 7 working days",
+    "Hindi, English & Hinglish",
+    "Answers 24 x 7",
 ];
 
 type Tone = "blue" | "violet" | "green";
@@ -52,39 +52,39 @@ const activity: {
         icon: MessageCircle,
         tone: "blue",
         title: "New enquiry on WhatsApp",
-        detail: "“Do you have any emergency appointments tomorrow?”",
-        time: "2:14 AM",
+        detail: "“Rate kya hai? Bulk milega?”",
+        time: "11:42 PM",
     },
     {
         icon: Zap,
         tone: "violet",
         title: "AI replied in 4 seconds",
-        detail: "Asked about symptoms and insurance",
-        time: "2:14 AM",
+        detail: "Shared prices, asked quantity and city",
+        time: "11:42 PM",
     },
     {
         icon: UserCheck,
         tone: "blue",
-        title: "Lead qualified",
-        detail: "Emergency visit · Insured · Contact saved",
-        time: "2:15 AM",
+        title: "Lead captured",
+        detail: "500 pcs · Indore · Serious buyer",
+        time: "11:43 PM",
     },
     {
         icon: CalendarCheck,
         tone: "green",
-        title: "Appointment booked",
-        detail: "Tomorrow, 9:30 AM · Reminder scheduled",
-        time: "2:16 AM",
+        title: "Sales team alerted",
+        detail: "Ready summary sent · Call at 10 AM",
+        time: "11:44 PM",
     },
 ];
 
 const industries: { icon: LucideIcon; label: string }[] = [
-    { icon: Stethoscope, label: "Clinics & dental" },
-    { icon: Scale, label: "Law & professional services" },
-    { icon: Building2, label: "Estate agents" },
-    { icon: Wrench, label: "Home services" },
+    { icon: ShoppingBag, label: "Shops & retailers" },
+    { icon: Factory, label: "Manufacturers & traders" },
+    { icon: Stethoscope, label: "Clinics & services" },
+    { icon: Building2, label: "Corporate / B2B" },
     { icon: Scissors, label: "Salons & wellness" },
-    { icon: ShoppingBag, label: "E-commerce" },
+    { icon: GraduationCap, label: "Coaching & education" },
 ];
 
 export default function Hero() {
@@ -127,16 +127,16 @@ export default function Hero() {
                                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
                                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
                             </span>
-                            Now onboarding new clients
+                            Founding price open for the first 5 businesses
                         </motion.div>
 
                         <motion.h1
                             {...fadeUp(0.08)}
                             className="text-[2.5rem] font-bold leading-[1.08] tracking-tight text-primary sm:text-5xl lg:text-[3.5rem]"
                         >
-                            Turn every enquiry into a{" "}
+                            Stop losing customers{" "}
                             <span className="bg-gradient-to-r from-accent to-[#7C3AED] bg-clip-text text-transparent">
-                                booked customer.
+                                on WhatsApp.
                             </span>
                         </motion.h1>
 
@@ -144,9 +144,9 @@ export default function Hero() {
                             {...fadeUp(0.16)}
                             className="mt-6 max-w-[34rem] text-lg leading-relaxed text-secondary"
                         >
-                            Custom AI assistants for WhatsApp and your website that answer
-                            questions, qualify leads and book appointments around the
-                            clock. Live in days, not months.
+                            An AI assistant on your existing WhatsApp number that answers
+                            your customers in seconds, 24 x 7, in Hindi, English and
+                            Hinglish. You handle the serious chats. It handles the rest.
                         </motion.p>
 
                         <motion.div
@@ -166,13 +166,13 @@ export default function Hero() {
 
                             <motion.button
                                 type="button"
-                                onClick={() => openChat("I'd like to book a free demo.")}
+                                onClick={() => openChat("I'd like to get started.")}
                                 whileHover={{ y: -1 }}
                                 whileTap={{ scale: 0.98 }}
                                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-white px-6 py-3.5 text-sm font-medium text-primary shadow-soft transition-colors hover:bg-section"
                             >
                                 <CalendarCheck className="h-4 w-4 text-accent" />
-                                Book a free demo
+                                Get started
                             </motion.button>
                         </motion.div>
 
@@ -213,9 +213,9 @@ export default function Hero() {
                                 </div>
                                 <div className="flex-1">
                                     <p className="text-sm font-medium text-primary">
-                                        Bright Smile Dental
+                                        Sharma Traders
                                     </p>
-                                    <p className="text-xs text-secondary">AI assistant</p>
+                                    <p className="text-xs text-secondary">WhatsApp AI assistant</p>
                                 </div>
                                 <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-medium text-emerald-700">
                                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
@@ -257,7 +257,7 @@ export default function Hero() {
                             </ul>
 
                             <div className="flex items-center justify-between border-t border-border bg-section px-5 py-3 text-xs text-secondary">
-                                <span>Handled overnight. No staff needed.</span>
+                                <span>Handled at 11 pm. No staff needed.</span>
                                 <span className="opacity-70">Illustrative example</span>
                             </div>
                         </div>
@@ -270,7 +270,7 @@ export default function Hero() {
                         >
                             <FaWhatsapp className="h-4 w-4 text-[#25D366]" />
                             <span className="text-xs font-medium text-primary">
-                                WhatsApp &amp; website
+                                Your WhatsApp number
                             </span>
                         </motion.div>
 
@@ -295,7 +295,7 @@ export default function Hero() {
                     className="mt-14 border-t border-border pt-8 md:mt-20"
                 >
                     <p className="text-center text-xs font-medium uppercase tracking-[0.14em] text-secondary">
-                        Built for service businesses
+                        Built for Indian businesses
                     </p>
                     <ul className="mt-5 flex flex-wrap justify-center gap-2.5">
                         {industries.map(({ icon: Icon, label }) => (

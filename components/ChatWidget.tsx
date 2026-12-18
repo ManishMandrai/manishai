@@ -210,7 +210,7 @@ export default function ChatWidget() {
                 className="mb-2 flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-2 text-xs font-medium text-white transition-colors hover:bg-[#1fb959]"
               >
                 <FaWhatsapp className="h-4 w-4" />
-                Book a free demo on WhatsApp
+                Chat with Manish on WhatsApp
               </a>
               <form
                 onSubmit={(e) => {

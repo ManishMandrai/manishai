@@ -1,5 +1,6 @@
 import { navLinks } from "@/lib/data";
 import Image from "next/image";
+import { EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER } from "@/lib/contact";
 
 
 export default function Footer() {
@@ -32,8 +33,11 @@ export default function Footer() {
                     ))}
                 </ul>
 
-                <p className="text-xs text-secondary">
-                    © {new Date().getFullYear()} Built by Manish ·{" "}
+                <p className="text-center text-xs leading-relaxed text-secondary md:text-right">
+                    <a href={`mailto:${EMAIL}`} className="hover:text-primary">{EMAIL}</a> ·{" "}
+                    <a href={`tel:+${WHATSAPP_NUMBER}`} className="hover:text-primary">{PHONE_DISPLAY}</a>
+                    <br />
+                    © {new Date().getFullYear()} Manish AI ·{" "}
                     <a href="/privacy" className="hover:text-primary">Privacy</a>
                 </p>
             </div>

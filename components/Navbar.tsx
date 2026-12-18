@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { navLinks } from "@/lib/data";
+import { DEMO_LINK } from "@/lib/contact";
 
 export default function Navbar() {
     const [scrolled, setScrolled] = useState(false);
@@ -65,7 +66,7 @@ export default function Navbar() {
 
                 {/* Desktop WhatsApp Button */}
                 <motion.a
-                    href="https://wa.me/918435428491"
+                    href={DEMO_LINK}
                     target="_blank"
                     rel="noopener noreferrer"
                     whileHover={{ y: -2 }}
@@ -115,7 +116,7 @@ export default function Navbar() {
 
                             <li className="pt-2">
                                 <a
-                                    href="https://wa.me/"
+                                    href={DEMO_LINK}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={() => setMenuOpen(false)}
