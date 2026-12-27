@@ -51,7 +51,7 @@ export default function Navbar() {
                 </a>
 
                 {/* Desktop Navigation */}
-                <ul className="hidden items-center gap-8 md:flex">
+                <ul className="hidden items-center gap-8 lg:flex">
                     {navLinks.map((link) => (
                         <li key={link.href}>
                             <a
@@ -71,7 +71,7 @@ export default function Navbar() {
                     rel="noopener noreferrer"
                     whileHover={{ y: -2 }}
                     whileTap={{ scale: 0.98 }}
-                    className="hidden items-center gap-2 rounded-xl bg-[#25D366] px-5 py-2 text-sm font-medium text-white shadow-soft transition-colors hover:bg-[#1fb959] md:inline-flex"
+                    className="hidden items-center gap-2 rounded-xl bg-[#0F7A5A] px-5 py-2 text-sm font-medium text-white shadow-soft transition-colors hover:bg-[#0C6248] lg:inline-flex"
                 >
                     <FaWhatsapp className="h-4 w-4" />
                     WhatsApp Us
@@ -80,7 +80,8 @@ export default function Navbar() {
                 {/* Mobile Menu Button */}
                 <button
                     onClick={() => setMenuOpen((prev) => !prev)}
-                    className="flex h-10 w-10 items-center justify-center rounded-full text-primary md:hidden"
+                    className="flex h-10 w-10 items-center justify-center rounded-full text-primary lg:hidden"
+                    aria-expanded={menuOpen}
                     aria-label={menuOpen ? "Close menu" : "Open menu"}
                 >
                     {menuOpen ? (
@@ -99,7 +100,7 @@ export default function Navbar() {
                         animate={{ opacity: 1, height: "auto" }}
                         exit={{ opacity: 0, height: 0 }}
                         transition={{ duration: 0.25 }}
-                        className="overflow-hidden border-t border-border bg-white md:hidden"
+                        className="overflow-hidden border-t border-border bg-white lg:hidden"
                     >
                         <ul className="container-content flex flex-col gap-1 py-4">
                             {navLinks.map((link) => (
@@ -120,7 +121,7 @@ export default function Navbar() {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={() => setMenuOpen(false)}
-                                    className="flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#1fb959]"
+                                    className="flex w-full items-center justify-center gap-2 rounded-full bg-[#0F7A5A] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#0C6248]"
                                 >
                                     <FaWhatsapp className="h-4 w-4" />
                                     WhatsApp Us

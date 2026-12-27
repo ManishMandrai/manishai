@@ -13,7 +13,6 @@ export default function Footer() {
                         alt="ManishAI logo"
                         width={60}
                         height={60}
-                        priority
                     />
                     {/* <span className="text-[15px] font-semibold tracking-tight text-primary">
                    ManishAI

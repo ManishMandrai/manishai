@@ -48,7 +48,7 @@ You only share information and approve. We handle the rest. No lock-in: cancel w
 
 ## 🛠️ About This Repo
 
-The source for the [manishai.xyz](https://manishai.xyz) landing page, built with **Next.js 15 (App Router) · TypeScript · Tailwind CSS · Framer Motion**, deployed on Vercel. No backend or environment variables are needed.
+The source for the [manishai.xyz](https://manishai.xyz) landing page, built with **Next.js 15 (App Router) · TypeScript · Tailwind CSS · Framer Motion**, deployed on Vercel. The site chat calls `/api/chat`, which needs an AI provider key: copy `.env.example` to `.env.local` locally, and set the same variables in Vercel.
 
 ```bash
 npm install
@@ -60,7 +60,7 @@ All copy (nav, services, steps, FAQ, chat messages) lives in `lib/data.ts`. Edit
 
 ```
 app/          layout, page, global styles
-components/   Navbar · Hero · WhatsAppCard · Services · HowItWorks · About · FAQ · CTA · Footer
+components/   Navbar · Hero · ChatWidget · Pricing · Services · HowItWorks · About · FAQ · CTA · Footer
 lib/data.ts   all site content
 ```
 

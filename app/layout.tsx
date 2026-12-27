@@ -4,6 +4,7 @@ import "./globals.css";
 import { Analytics } from "@vercel/analytics/next"
 
 
+import Motion from "@/components/Motion";
 import ChatWidget from "@/components/ChatWidget";
 
 const inter = Inter({
@@ -52,10 +53,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en-IN" className={inter.variable}>
       <body className="font-sans antialiased bg-background text-primary">
-        {children}
-        <ChatWidget />
+        <Motion>
+          {children}
+          <ChatWidget />
+        </Motion>
         <Analytics />
       </body>
     </html>

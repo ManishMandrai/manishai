@@ -17,12 +17,13 @@ import {
     type LucideIcon,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
+import { foundingSlots } from "@/lib/pricing";
 import { openChat } from "@/lib/contact";
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
 const fadeUp = (delay = 0) => ({
-    initial: { opacity: 0, y: 18 },
+    initial: false as const, // visible in server HTML
     animate: { opacity: 1, y: 0 },
     transition: { duration: 0.6, delay, ease: EASE },
 });
@@ -127,7 +128,7 @@ export default function Hero() {
                                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
                                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
                             </span>
-                            Founding price open for the first 7 businesses
+                            Founding price open for the first {foundingSlots} businesses
                         </motion.div>
 
                         <motion.h1
@@ -196,7 +197,7 @@ export default function Hero() {
 
                     {/* ---------- Right: live activity visual ---------- */}
                     <motion.div
-                        initial={{ opacity: 0, y: 28 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.2, ease: EASE }}
                         className="relative mx-auto w-full max-w-md px-3 py-8 md:max-w-none md:px-6"

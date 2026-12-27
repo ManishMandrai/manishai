@@ -16,7 +16,7 @@ const sections = [
   {
     title: "The chat on this website",
     body: [
-      "When you use the chat assistant on this site, your messages are sent to an AI provider (for example Google or Anthropic) so it can write a reply. The chat feature itself does not save your conversation on my servers.",
+      "When you use the chat assistant on this site, your messages are sent to an AI provider (Google, Groq or Anthropic) so it can write a reply. The chat feature itself does not save your conversation on my servers.",
       "The AI provider processes your messages under its own terms and may keep them for a limited time. Please don't share passwords, payment details, health information or other sensitive data in the chat.",
     ],
   },
@@ -31,7 +31,7 @@ const sections = [
     title: "What I don't do",
     body: [
       "I don't sell conversation data, and I don't use it to advertise to you.",
-      "This website doesn't use advertising or analytics cookies. If that changes, this page will be updated.",
+      "This website doesn't use advertising or analytics cookies. It counts page visits with Vercel Web Analytics, which works without cookies. If that changes, this page will be updated.",
     ],
   },
   {
@@ -69,7 +69,7 @@ export default function PrivacyPage() {
         </h1>
         <p className="mt-4 text-base leading-relaxed text-secondary">
           Short version: your messages are used to answer you, I keep as little as
-          possible, and I never sell it. Last updated 19 October 2026.
+          possible, and I never sell it. Last updated 27 December 2026.
         </p>
 
         <div className="mt-12 space-y-10">

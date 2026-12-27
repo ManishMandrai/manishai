@@ -215,11 +215,3 @@ export const faqs = [
   },
 ];
 
-export const whatsappMessages = [
-  { from: "customer", text: "Rate kya hai? Bulk milega?" },
-  { from: "ai", text: "Ji, bilkul! Kitni quantity chahiye aur kis city mein?" },
-  { from: "customer", text: "500 pieces, Indore." },
-  { from: "ai", text: "Bulk rate ₹42/piece. Aapki details team ko bhej di hain." },
-  { from: "customer", text: "Theek hai, call karwa dijiye." },
-  { from: "ai", text: "Done! Team aaj 6 baje tak call karegi." },
-];

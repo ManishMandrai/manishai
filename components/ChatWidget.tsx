@@ -207,7 +207,7 @@ export default function ChatWidget() {
                 href={DEMO_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mb-2 flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-2 text-xs font-medium text-white transition-colors hover:bg-[#1fb959]"
+                className="mb-2 flex items-center justify-center gap-2 rounded-xl bg-[#0F7A5A] px-4 py-2 text-xs font-medium text-white transition-colors hover:bg-[#0C6248]"
               >
                 <FaWhatsapp className="h-4 w-4" />
                 Chat with Manish on WhatsApp

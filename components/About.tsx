@@ -64,7 +64,6 @@ export default function About() {
               sizes="(min-width: 1024px) 340px, 90vw"
               className="object-cover object-top"
               
-              priority
             />
             <div className="absolute inset-x-3 bottom-3 flex items-center justify-between rounded-xl border border-white/60 bg-white/85 px-4 py-3 backdrop-blur">
               <div>

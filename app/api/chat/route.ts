@@ -16,7 +16,7 @@ function rateLimited(ip: string) {
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
   recent.push(now);
   hits.set(ip, recent);
-  if (hits.size > 5000) hits.clear();
+  if (hits.size > 5000) hits.delete(hits.keys().next().value!); // drop oldest, keep other limits
   return recent.length > MAX_REQUESTS_PER_WINDOW;
 }
 
@@ -58,6 +58,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Too many messages. Please wait a minute." }, { status: 429 });
   }
 
+  if (Number(req.headers.get("content-length") ?? 0) > 32_000) {
+    return NextResponse.json({ error: "Message too large" }, { status: 413 });
+  }
+
   let body: { messages?: unknown };
   try {
     body = await req.json();
@@ -65,7 +69,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Bad request" }, { status: 400 });
   }
 
-  const messages = clean(body.messages);
+  const messages = clean(body?.messages);
   if (!messages.length || messages[messages.length - 1].role !== "user") {
     return NextResponse.json({ error: "Bad request" }, { status: 400 });
   }

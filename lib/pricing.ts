@@ -1,11 +1,13 @@
 /* One simple offer, same numbers as the PDF pitch.                    */
 /* The website AND the chatbot both read from this file.               */
 
+export const foundingSlots = 5;
+
 export const offer = {
   setup: "₹15,000",
   setupNote: "+ GST. One time.",
   monthly: "₹1,999",
-  monthlyNote: "+ GST. Founding price for the first 5 businesses, locked for 12 months.",
+  monthlyNote: `+ GST. Founding price for the first ${foundingSlots} businesses, locked for 12 months.`,
   regularMonthly: "₹3,999",
   whatsapp: "At actual cost",
   whatsappNote: "Paid directly to Meta. We add nothing.",
