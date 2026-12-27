@@ -127,7 +127,7 @@ export default function Hero() {
                                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
                                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
                             </span>
-                            Founding price open for the first 5 businesses
+                            Founding price open for the first 7 businesses
                         </motion.div>
 
                         <motion.h1
