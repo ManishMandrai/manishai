@@ -5,7 +5,8 @@ import { EMAIL } from "@/lib/contact";
 
 const questions = [
   {
-    ask: "It's 2:07 a.m. A customer types: “bhaiya rate??” What do you do?",
+    ask: "It's 2:07 a.m. A customer types: “Bhaiya, biryani ka rate kya hai?” What do you do?",
+
     options: [
       { text: "Reply with the correct price", reply: "Fast and correct. Suspiciously good.", points: 1 },
       { text: "Guess a price and hope", reply: "The shop owner has fainted.", points: 0 },
