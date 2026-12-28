@@ -3,9 +3,9 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, Phone } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_NUMBER, PHONE_DISPLAY } from "@/lib/contact";
+import { ArrowUpRight } from "lucide-react";
+import { WHATSAPP_NUMBER } from "@/lib/contact";
 
 
 const mainLinks = [
@@ -143,14 +143,6 @@ export default function Navbar() {
               <FaWhatsapp aria-hidden="true" className="h-5 w-5" />
               Chat with us
             </a>
-            {/* <a
-              href={`tel:+${WHATSAPP_NUMBER}`}
-              onClick={close}
-              className="flex min-h-[52px] items-center justify-center gap-2 rounded-full border border-white/50 font-semibold"
-            >
-              <Phone aria-hidden="true" className="h-4 w-4" />
-              Call {PHONE_DISPLAY}
-            </a> */}
           </div>
         </div>
       </div>

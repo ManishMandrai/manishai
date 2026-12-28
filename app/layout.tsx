@@ -12,7 +12,7 @@ const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-disp
 
 const title = "ManishAI | Websites and AI Assistants for Indian Businesses";
 const description =
-  "Websites and WhatsApp AI assistants for local businesses in India, from Bhopal. Websites from ₹5,999.";
+  "Websites and WhatsApp AI assistants for local businesses in India, from Madhya Pradesh. Websites from ₹5,999.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://manishai.xyz"),

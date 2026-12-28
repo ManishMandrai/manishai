@@ -6,7 +6,6 @@ import Assistant from "@/components/Assistant";
 import Audience from "@/components/Audience";
 import Pricing from "@/components/Pricing";
 import HowItWorks from "@/components/HowItWorks";
-import About from "@/components/About";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 
