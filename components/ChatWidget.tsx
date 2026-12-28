@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { MessageCircle, X } from "lucide-react";
 import { DEMO_LINK, WHATSAPP_NUMBER } from "@/lib/contact";
 import { fallbackAnswers } from "@/lib/fallback";
 
@@ -24,7 +25,7 @@ export default function ChatWidget() {
     const inputRef = useRef<HTMLInputElement>(null);
 
     useEffect(() => {
-        endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
+        if (open) endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
     }, [messages, loading, open]);
 
     // Keep the latest state reachable from the window event listener below.
@@ -127,27 +128,38 @@ export default function ChatWidget() {
         ? `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`Hi Manish, I'd like a free demo. From the website chat: ${asked}`)}`
         : DEMO_LINK;
 
-    if (!open && !scrolled) return null;
-
-    if (!open) {
-        return (
-            <button type="button" onClick={() => setOpen(true)} className="btn-primary fixed bottom-4 right-4 z-[60] w-auto">
-                Try our AI
-            </button>
-        );
-    }
-
     // Full screen on phones, a panel in the corner on larger screens.
     return (
-        <div
-            role="dialog"
-            aria-label="Chat with ManishAI assistant"
-            className="fixed inset-x-0 top-0 z-[60] flex h-[100dvh] flex-col bg-background sm:inset-auto sm:bottom-4 sm:right-4 sm:h-[560px] sm:max-h-[calc(100dvh-2rem)] sm:w-[380px] sm:overflow-hidden sm:rounded sm:border sm:border-primary"
-        >
-            <div className="flex items-center justify-between bg-primary px-4 py-3 text-white">
+        <>
+            {!open && scrolled && (
+                <button
+                    type="button"
+                    onClick={() => setOpen(true)}
+                    aria-label="Open chat"
+                    className="fixed bottom-4 right-4 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-accent text-white shadow-[0_10px_30px_-10px_rgba(20,23,31,0.6)]"
+                >
+                    <MessageCircle aria-hidden="true" className="h-6 w-6" />
+                </button>
+            )}
+
+            <div
+                role="dialog"
+                aria-label="Chat with ManishAI assistant"
+                className={`fixed inset-x-0 top-0 z-[60] flex h-[100dvh] flex-col bg-background duration-500 sm:inset-auto sm:bottom-4 sm:right-4 sm:h-[560px] sm:max-h-[calc(100dvh-2rem)] sm:w-[380px] sm:overflow-hidden sm:rounded-[28px] sm:border sm:border-border ${
+                    open
+                        ? "visible transition-[clip-path] [clip-path:circle(150%_at_calc(100%-44px)_calc(100%-44px))]"
+                        : "invisible transition-[clip-path,visibility] [clip-path:circle(0%_at_calc(100%-44px)_calc(100%-44px))]"
+                }`}
+            >
+            <div className="flex items-center justify-between bg-accent py-2 pl-5 pr-2 text-white">
                 <p className="font-semibold">ManishAI Assistant</p>
-                <button type="button" onClick={() => setOpen(false)} className="min-h-[44px] px-2 text-sm underline">
-                    Close
+                <button
+                    type="button"
+                    onClick={() => setOpen(false)}
+                    aria-label="Close chat"
+                    className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-accent"
+                >
+                    <X aria-hidden="true" className="h-5 w-5" />
                 </button>
             </div>
 
@@ -161,15 +173,6 @@ export default function ChatWidget() {
                 {loading && <p className={`${botBubble} text-secondary`}>Typing...</p>}
 
                 {(messages.length === 0 || failed) && !loading && (
-                    <div className="flex flex-col items-end gap-2 pt-3">
-                        {fallbackAnswers.map((item) => (
-                            <button key={item.question} type="button" onClick={() => answer(item)} className={chip}>
-                                {item.question}
-                            </button>
-                        ))}
-                    </div>
-                )}
-                {failed && !loading && (
                     <div className="flex flex-col items-end gap-2 pt-3">
                         {fallbackAnswers.map((item) => (
                             <button key={item.question} type="button" onClick={() => answer(item)} className={chip}>
@@ -212,6 +215,7 @@ export default function ChatWidget() {
                     AI replies can be wrong. Chats go to an AI provider. <a href="/privacy" className="underline">Privacy</a>
                 </p>
             </div>
-        </div>
+            </div>
+        </>
     );
 }

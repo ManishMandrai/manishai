@@ -1,5 +1,5 @@
 export const assistant = {
-  title: "An assistant that replies while you work",
+    title: "Never miss a customer message",
   text: "It answers on your WhatsApp number in Hindi, English and Hinglish, using your prices and timings.",
   does: [
     "Answers price and timing questions",

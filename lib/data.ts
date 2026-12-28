@@ -16,6 +16,7 @@ import {
   Stethoscope,
   Building2,
 } from "lucide-react";
+
 import { offer, plans } from "@/lib/pricing";
 
 export const navLinks = [
@@ -154,65 +155,38 @@ export const afterLaunch = {
 export const whatsappNote =
   "Go-live also depends on Meta's WhatsApp approval, which we handle for you. It can occasionally add a little time.";
 
-export const faqs = [
+
+  export const faqs = [
   {
-    question: "What exactly is it?",
-    answer:
-      "A smart assistant on your existing WhatsApp number. It replies with your prices, your offers and your tone, and hands serious chats to you.",
+    question: "What does it cost?",
+    answer: `A website is ${plans[0].price} one time. WhatsApp auto-reply is ${offer.setup} set-up, then ${offer.monthly} a month. Both together are ${plans[2].price} set-up, then ${offer.monthly} a month.`,
+  },
+  {
+    question: "Can I take only the website?",
+    answer: "Yes. You can take the website, the auto-reply, or both.",
   },
   {
     question: "Do I need any technical knowledge?",
-    answer:
-      "No. You share your price list, FAQs and timings, and approve the result. We handle everything else.",
+    answer: "No. You share your details and approve the result. We handle the rest.",
   },
   {
-    question: "What if it doesn't know the answer?",
-    answer:
-      "It never guesses. If it isn't sure, it hands the chat to you.",
+    question: "What is WhatsApp auto-reply?",
+    answer: "It answers customers on your WhatsApp number using your prices and timings, in Hindi, English or Hinglish. If it isn't sure, it hands the chat to you.",
   },
   {
-    question: "Which languages does it speak?",
-    answer:
-      "Hindi, English and Hinglish. It replies in the language your customer writes in.",
+    question: "How long does it take?",
+    answer: "Auto-reply goes live in about 7 working days, including Meta's WhatsApp approval. That approval can sometimes take longer. For a website, we tell you the date before we start.",
   },
   {
-    question: "How long until it goes live?",
-    answer:
-      "About 7 working days. Meta's WhatsApp approval is part of that, and we handle it.",
-  },
-   {
-    question: "What does it cost?",
-    answer: `A website is ${plans[0].price} one time. WhatsApp auto-reply is ${offer.setup} set-up, then ${offer.monthly} a month (founding price for the first 5 businesses, locked for 12 months; regular ${offer.regularMonthly}). Both together: ${plans[2].price} set-up, then ${offer.monthly} a month. Meta's message charges are paid directly to Meta.`,
-  },
-  {
-    question: "What does Meta charge for messages?",
-    answer:
-      "Meta gives the first 1,000 service replies each month free, then about ₹0.14 each including GST (December 2026 rate, set by Meta).",
-  },
-  {
-    question: "What does the monthly fee cover?",
-    answer:
-      "The AI, hosting, support, a monthly report and 5 content updates a month. Fair use: up to 3,000 replies a month.",
+    question: "Are there any other charges?",
+    answer: "Domain and hosting for a website are billed separately. For auto-reply, Meta's message charges are paid directly to Meta.",
   },
   {
     question: "Whose data is it?",
-    answer:
-      "Yours. It is on your number, and we never sell or share it. You can see every chat and pause the assistant any time. See the Privacy page for details.",
+    answer: "Yours. We never sell it. You can see every chat and pause the auto-reply at any time.",
   },
   {
-    question: "Am I locked in?",
-    answer:
-      "No. Cancel any time with 30 days' notice.",
-  },
-  {
-    question: "What support do I get?",
-    answer:
-      "Real support from Manish directly. Changes are done in 24 hours, Monday to Saturday, 10 am to 7 pm.",
-  },
-  {
-    question: "How do we get started?",
-    answer:
-      "Send your business details and WhatsApp number on WhatsApp or email. Your assistant starts answering customers in about 7 working days.",
+    question: "Can I cancel?",
+    answer: "Yes. Stop the monthly service with 30 days' notice. Set-up refunds are explained in our Terms.",
   },
 ];
-

@@ -25,7 +25,6 @@ export default function Home() {
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <Navbar />
       <Hero />
       <Websites />
       <Assistant />
@@ -33,7 +32,6 @@ export default function Home() {
       <Pricing />
       <HowItWorks />
       <FAQ />
-      <Footer />
     </main>
   );
 }

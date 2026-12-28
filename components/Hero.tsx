@@ -28,10 +28,10 @@ export default function Hero() {
                 <p className="lead mx-auto">{hero.text}</p>
                 <div className="mt-6 flex justify-center gap-3">
                     <a href={DEMO_LINK} target="_blank" rel="noopener noreferrer" className="btn-primary w-auto">
-                        Get a free demo
+                        Learn More
                     </a>
                     <button type="button" onClick={() => openChat()} className="btn-outline w-auto">
-                        Try our AI
+                        Try it 
                     </button>
                 </div>
             </div>

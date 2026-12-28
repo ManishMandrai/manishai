@@ -1,5 +1,4 @@
-/* One simple offer, same numbers as the PDF pitch.                    */
-/* The website AND the chatbot both read from this file.               */
+/* The website AND the chatbot both read from this file. */
 
 export const foundingSlots = 5;
 
@@ -16,26 +15,29 @@ export const offer = {
 export const plans = [
   {
     name: "Website",
+    tagline: "Get found online and get calls",
     price: "₹5,999",
     monthly: "",
-    items: ["1 page, up to 5 sections", "WhatsApp and call buttons", "Basic SEO", "1 round of changes", "Domain and hosting billed separately"],
+    items: ["1 page, up to 5 sections", "WhatsApp and call buttons", "Basic Google SEO", "1 round of changes", "Domain and hosting billed separately"],
   },
   {
-    name: "AI assistant",
+    name: "WhatsApp auto-reply",
+    tagline: "Reply to customers, even at night",
     price: offer.setup,
     monthly: offer.monthly,
-    items: ["Set-up on your WhatsApp number", "Answers from your prices and FAQs", "Lead capture and monthly report", "Up to 3,000 replies a month"],
+    items: ["Set-up on your WhatsApp number", "Answers from your prices and FAQs", "Saves leads, with a monthly report", "Up to 3,000 replies a month"],
   },
   {
-    name: "Website + AI",
+    name: "Website + auto-reply",
+    tagline: "Get enquiries and answer them",
     price: "₹17,999",
     monthly: offer.monthly,
-    items: ["Everything in both plans", "Save ₹1,999 on set-up"],
+    items: ["Everything in Website", "Everything in WhatsApp auto-reply", "You save ₹1,999 on set-up"],
   },
 ];
 
 export const monthlyIncludes = [
-  "The AI assistant, hosting and support",
+  "The auto-reply, hosting and support",
   "A monthly report of leads and chats",
   "5 content updates a month (prices, offers, FAQs)",
   "Up to 3,000 replies a month (fair use)",
@@ -50,4 +52,4 @@ export const promises = [
   { title: "Full control", text: "See every chat. Pause any time." },
   { title: "Real support", text: "Changes in 24 hours. Mon–Sat, 10 am–7 pm." },
   { title: "No lock-in", text: "Cancel with 30 days' notice." },
-];
+]
