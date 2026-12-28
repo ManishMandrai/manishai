@@ -32,7 +32,6 @@ export default function Home() {
       <Audience />
       <Pricing />
       <HowItWorks />
-      <About />
       <FAQ />
       <Footer />
     </main>

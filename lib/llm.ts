@@ -2,11 +2,11 @@
 export type ChatMessage = { role: "user" | "assistant"; content: string };
 
 const {
-  LLM_PROVIDER = "gemini",
+  LLM_PROVIDER = "groq",
   GEMINI_API_KEY,
   GEMINI_MODEL = "gemini-3.5-flash-lite",
   GROQ_API_KEY,
-  GROQ_MODEL = "llama-3.3-70b-versatile",
+  GROQ_MODEL = "openai/gpt-oss-120b",
   ANTHROPIC_API_KEY,
   CLAUDE_MODEL = "claude-haiku-5-5",
 } = process.env;
@@ -57,7 +57,8 @@ async function groq(system: string, messages: ChatMessage[]) {
     signal: AbortSignal.timeout(TIMEOUT_MS),
     body: JSON.stringify({
       model: GROQ_MODEL,
-      max_tokens: 400,
+      max_completion_tokens: 1000,
+      reasoning_effort: "low",
       messages: [{ role: "system", content: system }, ...messages],
     }),
   });
