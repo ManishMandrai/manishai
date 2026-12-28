@@ -1,14 +1,13 @@
 import { faqs } from "@/lib/data";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import Problem from "@/components/Problem";
-import Services from "@/components/Services";
-import SeeItWork from "@/components/SeeItWork";
-import HowItWorks from "@/components/HowItWorks";
+import Websites from "@/components/Websites";
+import Assistant from "@/components/Assistant";
+import Audience from "@/components/Audience";
 import Pricing from "@/components/Pricing";
+import HowItWorks from "@/components/HowItWorks";
 import About from "@/components/About";
 import FAQ from "@/components/FAQ";
-import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
 // FAQ structured data for search engines, built from the same copy as the page.
@@ -28,14 +27,13 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <Navbar />
       <Hero />
-      <Problem />
-      <Services />
-      <SeeItWork />
-      <HowItWorks />
+      <Websites />
+      <Assistant />
+      <Audience />
       <Pricing />
+      <HowItWorks />
       <About />
       <FAQ />
-      <CTA />
       <Footer />
     </main>
   );

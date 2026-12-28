@@ -4,14 +4,35 @@
 export const foundingSlots = 5;
 
 export const offer = {
-  setup: "₹15,000",
-  setupNote: "+ GST. One time.",
+  setup: "₹13,999",
+  setupNote: "One time.",
   monthly: "₹1,999",
-  monthlyNote: `+ GST. Founding price for the first ${foundingSlots} businesses, locked for 12 months.`,
+  monthlyNote: `Founding price for the first ${foundingSlots} businesses, locked for 12 months.`,
   regularMonthly: "₹3,999",
   whatsapp: "At actual cost",
   whatsappNote: "Paid directly to Meta. We add nothing.",
 };
+
+export const plans = [
+  {
+    name: "Website",
+    price: "₹5,999",
+    monthly: "",
+    items: ["1 page, up to 5 sections", "WhatsApp and call buttons", "Basic SEO", "1 round of changes", "Domain and hosting billed separately"],
+  },
+  {
+    name: "AI assistant",
+    price: offer.setup,
+    monthly: offer.monthly,
+    items: ["Set-up on your WhatsApp number", "Answers from your prices and FAQs", "Lead capture and monthly report", "Up to 3,000 replies a month"],
+  },
+  {
+    name: "Website + AI",
+    price: "₹17,999",
+    monthly: offer.monthly,
+    items: ["Everything in both plans", "Save ₹1,999 on set-up"],
+  },
+];
 
 export const monthlyIncludes = [
   "The AI assistant, hosting and support",

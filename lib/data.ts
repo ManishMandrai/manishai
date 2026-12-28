@@ -18,13 +18,13 @@ import {
 } from "lucide-react";
 
 export const navLinks = [
-  { label: "What it does", href: "#services" },
-  { label: "See it work", href: "#see-it-work" },
-  { label: "How it works", href: "#how-it-works" },
-  { label: "Pricing", href: "#pricing" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
+  { label: "Services", href: "/#services" },
+  { label: "How it works", href: "/#how-it-works" },
+  { label: "Pricing", href: "/#pricing" },
+  { label: "About", href: "/#about" },
+  { label: "FAQ", href: "/#faq" },
 ];
+
 
 // NOTE: `title` + `description` are also read by the website chatbot
 // (lib/chatPrompt.ts), so keep them accurate. Only list what you can deliver.

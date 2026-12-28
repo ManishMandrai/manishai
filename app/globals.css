@@ -2,44 +2,36 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  scroll-behavior: smooth;
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-primary font-sans antialiased; }
+  h1, h2, h3 { @apply font-display font-bold tracking-tight; }
+  ::selection { background: rgba(31, 69, 199, 0.18); }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-accent; }
 }
 
-body {
-  background-color: #ffffff;
-  color: #111827;
-}
+@layer components {
+  /* Layout (mobile first) */
+  .container-content { @apply mx-auto max-w-content px-5 md:px-10; }
+  .section { @apply border-t border-border py-12 md:py-20; }
 
-::selection {
-  background-color: rgba(37, 99, 235, 0.15);
-}
+  /* Text */
+  .h-hero { @apply text-4xl leading-[1.1] md:text-6xl; }
+  .h-section { @apply text-2xl leading-tight md:text-4xl; }
+  .lead { @apply mt-3 max-w-prose text-base leading-relaxed text-secondary md:text-lg; }
 
-.container-content {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
-}
+  /* Buttons: one shape, three colours */
+  .btn { @apply inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded border px-5 text-base font-semibold transition-colors sm:w-auto; }
+  .btn-primary { @apply btn border-accent bg-accent text-white hover:bg-accent-hover; }
+  .btn-outline { @apply btn border-primary text-primary hover:bg-surface; }
+  .btn-whatsapp { @apply btn border-whatsapp bg-whatsapp text-white; }
 
-@media (min-width: 768px) {
-  .container-content {
-    padding-left: 2.5rem;
-    padding-right: 2.5rem;
-  }
-}
-
-:focus-visible {
-  outline: 2px solid #2563eb;
-  outline-offset: 2px;
-  border-radius: 4px;
+  /* Boxes: price section only */
+  .box { @apply rounded border border-border bg-surface p-6; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
