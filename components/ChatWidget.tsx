@@ -103,6 +103,15 @@ export default function ChatWidget() {
         }
     }
 
+    const [scrolled, setScrolled] = useState(false);
+
+    useEffect(() => {
+        const onScroll = () => setScrolled(window.scrollY > 700);
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+        return () => window.removeEventListener("scroll", onScroll);
+    }, []);
+
     // Ready answers that work without the AI.
     function answer(item: (typeof fallbackAnswers)[number]) {
         setMessages([
@@ -117,6 +126,8 @@ export default function ChatWidget() {
     const whatsappLink = asked
         ? `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`Hi Manish, I'd like a free demo. From the website chat: ${asked}`)}`
         : DEMO_LINK;
+
+    if (!open && !scrolled) return null;
 
     if (!open) {
         return (
@@ -167,8 +178,11 @@ export default function ChatWidget() {
                         ))}
                     </div>
                 )}
+
                 <div ref={endRef} />
             </div>
+
+
 
             <div className="border-t border-border bg-surface p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
                 <form

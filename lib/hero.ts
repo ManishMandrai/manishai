@@ -13,6 +13,6 @@ export const heroDemo = {
     { from: "customer", text: "Hi, daant mein dard hai. Kal appointment milega?" },
     { from: "clinic", text: "Ji, kal 11:00 ya 5:30 khaali hai. Kaunsa time theek rahega?" },
     { from: "customer", text: "5:30" },
-    { from: "clinic", text: "Done. Kal 5:30 baje ki booking ho gayi. Apna naam bata dijiye." },
+    { from: "clinic", text: "Theek hai. 5:30 ki booking ke liye apna naam bata dijiye." },
   ],
 };

@@ -16,6 +16,7 @@ import {
   Stethoscope,
   Building2,
 } from "lucide-react";
+import { offer, plans } from "@/lib/pricing";
 
 export const navLinks = [
   { label: "Services", href: "/#services" },
@@ -24,6 +25,7 @@ export const navLinks = [
   { label: "About", href: "/#about" },
   { label: "FAQ", href: "/#faq" },
 ];
+
 
 
 // NOTE: `title` + `description` are also read by the website chatbot
@@ -178,10 +180,9 @@ export const faqs = [
     answer:
       "About 7 working days. Meta's WhatsApp approval is part of that, and we handle it.",
   },
-  {
+   {
     question: "What does it cost?",
-    answer:
-      "A one-time setup of ₹15,000 + GST, then ₹1,999 a month + GST (founding price for the first 5 businesses, locked for 12 months; regular ₹3,999). WhatsApp message charges are paid at actual cost directly to Meta. We add nothing.",
+    answer: `A website is ${plans[0].price} one time. WhatsApp auto-reply is ${offer.setup} set-up, then ${offer.monthly} a month (founding price for the first 5 businesses, locked for 12 months; regular ${offer.regularMonthly}). Both together: ${plans[2].price} set-up, then ${offer.monthly} a month. Meta's message charges are paid directly to Meta.`,
   },
   {
     question: "What does Meta charge for messages?",
