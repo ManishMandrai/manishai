@@ -22,7 +22,7 @@ const questions = [
     ],
   },
   {
-    ask: "A client says: “Small change only.” You hear…",
+    ask: "A client says: “Small change only.” You hear… ",
     options: [
       { text: "A small change", reply: "Sweet, innocent human.", points: 0 },
       { text: "A new website", reply: "You have seen things.", points: 1 },

@@ -38,7 +38,7 @@ export default function LegalPage({
         <div className="mt-10 grid gap-8 lg:grid-cols-[240px_1fr] lg:gap-16">
           <nav aria-label="On this page" className="self-start lg:sticky lg:top-24">
             <details className="rounded-[20px] border border-border bg-surface px-5 lg:hidden">
-              <summary className="cursor-pointer py-4 font-semibold">On this page</summary>
+              <summary className="cursor-pointer py-6 font-semibold">On this page</summary>
               <ul className="pb-3">
                 {sections.map((s) => (
                   <li key={s.title}>
